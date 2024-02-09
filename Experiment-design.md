@@ -1,5 +1,3 @@
-# Experiment design
-
 For measuring glucose concentration in blood by Raman Spectroscopy, we need to ensure that our instruments are into proper condition and they can measure the results correctly.
 
 The experiment design are divided as two sections below
