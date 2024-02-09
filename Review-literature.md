@@ -132,3 +132,17 @@ Please see the table below for a summary of all the sources I read.
 |      |3. PCA: employed to extract key information from the spectral data and simplify the model input.|
 |      |** A total of 24 principal components were selected to represent the original spectral data.|
 |Results|The mean values of $R^2$ and RMSEP for the proposed model were 0.9928 and 0.1928|
+
+
+# 7. Visible micro-Raman spectroscopy for determining glucose content in beverage industry
+
+|Title|Visible micro-Raman spectroscopy for determining glucose content in beverage industry|
+|------|-----|
+|Year|2011|
+|Preparation|1. |
+|      |2. |
+|Instrument|1. |
+|      | |
+|      | |
+|Method| |
+|Results|The mean values of $R^2$ and RMSEP for the proposed model were 0.9928 and 0.1928|
