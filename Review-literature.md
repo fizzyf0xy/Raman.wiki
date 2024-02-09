@@ -139,10 +139,13 @@ Please see the table below for a summary of all the sources I read.
 |Title|Visible micro-Raman spectroscopy for determining glucose content in beverage industry|
 |------|-----|
 |Year|2011|
-|Preparation|1. |
-|      |2. |
+|Preparation|1. Biochemical assay is used to validate the concentrations |
+|      |The assay involves the use of glucose oxidase (GOD) from Aspergillus niger to catalyze the oxidation of glucose to gluconic acid, which generates hydrogen peroxide.|
+|      |The resulting hydrogen peroxide is detected using a chromogenic oxygen acceptor composed of phenol and 4-aminophenazone in the presence of horseradish peroxidase.|
+|      |2. Samples : Sport drinks 
 |Instrument|1. |
 |      | |
 |      | |
-|Method| |
-|Results|The mean values of $R^2$ and RMSEP for the proposed model were 0.9928 and 0.1928|
+|Method| iPLS (interval Partial Least Square) |
+|Preprocessing| -- |
+|Results||
