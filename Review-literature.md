@@ -142,10 +142,14 @@ Please see the table below for a summary of all the sources I read.
 |Preparation|1. Biochemical assay is used to validate the concentrations |
 |      |The assay involves the use of glucose oxidase (GOD) from Aspergillus niger to catalyze the oxidation of glucose to gluconic acid, which generates hydrogen peroxide.|
 |      |The resulting hydrogen peroxide is detected using a chromogenic oxygen acceptor composed of phenol and 4-aminophenazone in the presence of horseradish peroxidase.|
-|      |2. Samples : Sport drinks 
-|Instrument|1. |
-|      | |
-|      | |
+|      |2. Samples : Sport drinks A,B,C,D|
+|Instrument|Micro-Raman Spectroscopy|
+|      |The micro-Raman spectrometer was equipped with an optical confocal microscope (Olympus BX40) connected by a 50 lm optical fiber to a Jobin-Yvon TriAx 180 monochromator equipped|
+|      |The visible laser source was a He– Ne laser operating at a wavelength 633 nm, with a maximum nominal power of 17 mW|
+|      |50X optical objective (Olympus MPLAN 50X/ 0.75) on a circular area with diameter of 20 lm|
+|      |Three gratings with 300, 600 and 1800 grooves/mm were selectable|
+|      |The spectra were acquired using accumulation times ranging from 60 to 600 s by means of a double acquisition process which permits the rejection of spurious peaks due to direct CCD excitations|
 |Method| iPLS (interval Partial Least Square) |
 |Preprocessing| -- |
-|Results||
+|Results|1. Glucose solution for building iPLS: linear fitting with an angular coefficient equal to 1.004 ± 0.008 and a correlation coefficient of 0.991|
+|      |
