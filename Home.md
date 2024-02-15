@@ -1,24 +1,8 @@
-- [Topic](#topic)
-  - [Subtopic a](#subtopic-a)
-  - [Subtopic b](#subtopic-b)
-    - [sdkjlksje](#sdkjlksje)
+- [Index](#index)
 
+# Index
 
 The index for wiki ja
-- [Revire Literature](./Review-literature.md)
-- [Review Literature](https://github.com/fizzyf0xy/Raman/wiki/Review-literature)
 
-# Topic
-
-df;lkgldfg
-
-## Subtopic a
-
-dlfgkl;dfkgd
-
-## Subtopic b
-
-**kdjfklgdfg**
-
-
-### sdkjlksje
+- [Experimental Design](./Experiment-design.md)
+- [Review Literature](./Review-literature.md)
