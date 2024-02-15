@@ -35,10 +35,12 @@ After we prepared all of glucose concentration, we'll set the first parameters o
 |:----:|:----:|
 |Laser|785 nm|
 |Grating|600 nm|
-|Accumulation time|1|
-|Exposure time|1|
+|Accumulation time|TBA|
+|Exposure time|TBA|
 
 ### 1.3) Measure all of glucose concentration
-Then we collect three measuements on every sample for improving accuracy
+Then we collect three measurements on every sample for improving accuracy
 
 ## 2. Glucose concentration in blood
+
+-- TBA --
