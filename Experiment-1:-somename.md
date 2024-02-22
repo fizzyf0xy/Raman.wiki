@@ -41,7 +41,8 @@ Humidity: 52%
 
 ## Question 1: Is there any differeces between glass holder and plastic holder?
 
-`Insert Glass and plastic holder`
+![20240222_163642](https://github.com/fizzyf0xy/Raman/assets/9990003/ac599dba-62b8-4e78-b69e-512e767644e2)
+
 
 To answer this question. I will
 1. Measure empty Glass vs Plastic
