@@ -1,1 +1,49 @@
-some content
+# Experiment 1: Accessing Water
+
+- [Experiment 1: Accessing Water](#experiment-1-accessing-water)
+  - [Objective](#objective)
+  - [Methodology](#methodology)
+    - [Configuration](#configuration)
+  - [Question 1: Is there any differeces between glass holder and plastic holder?](#question-1-is-there-any-differeces-between-glass-holder-and-plastic-holder)
+
+## Objective
+
+To understand the differences between (1) Tap Water, (2) Drinking water, (3) Distilled water.
+
+`Insert Picture of Drinking Water`
+
+`Insert Picture of Distilled Water`
+
+## Methodology
+
+### Configuration
+
+
+Hardware:
+
+- Laser: 785mm
+- Power: 10/0.71/(A)/358 (W)
+- Front entrance slit: 0.25 mm
+  `Insert Slit`
+- Lens: 10x
+
+Software:
+
+- Spectro Center: 1000
+- Acq. time (s): 360
+- Accumulation: 1
+- Gratng: 600
+
+Time: 17:37
+Date: 22-02-2024
+Temp: 25.3
+Humidity: 52%
+
+## Question 1: Is there any differeces between glass holder and plastic holder?
+
+`Insert Glass and plastic holder`
+
+To answer this question. I will
+1. Measure empty Glass vs Plastic
+2. Measure tap water in Glass vs Plastic
+  
