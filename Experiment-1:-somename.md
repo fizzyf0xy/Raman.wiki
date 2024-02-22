@@ -14,6 +14,7 @@ To understand the differences between (1) Tap Water, (2) Drinking water, (3) Dis
 
 `Insert Picture of Distilled Water`
 
+
 ## Methodology
 
 ### Configuration
@@ -23,9 +24,11 @@ Hardware:
 
 - Laser: 785mm
 - Power: 10/0.71/(A)/358 (W)
-- Front entrance slit: 0.25 mm
-  `Insert Slit`
 - Lens: 10x
+- Front entrance slit: 0.25 mm
+
+![20240222_162608](https://github.com/fizzyf0xy/Raman/assets/9990003/979ccb78-6fc9-4b52-b536-e5aa1d48dc52)
+
 
 Software:
 
