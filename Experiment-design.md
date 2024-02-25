@@ -7,8 +7,11 @@ The experiment design are divided as two sections below
 
 Before we do both experiments aboved, we need to measure all of the noises of instrument as a reference to remove background noises in preprocessing process.
 
+The various glucose concentrations in blood are depend on fluctuant in human health conditions and their behaviours. When they eat carbohydrates, their bodies break them down into glucose, which then enters the bloodstream, causing blood sugar levels to rise. 
+This is the comprehensive table of glucose concentration in blood from the National Institute for Clinical Excellence (NICE)
+
 ## 1. Glucose concentration in water
-This experimant design is based on the paper name [Rapid, Sensitive and Selective Optical Glucose Sensing with Stimulated Raman Scattering (SRS)](https://github.com/fizzyf0xy/Raman/blob/main/review%20literature.md#1-rapid-sensitive-and-selective-optical-glucose-sensing-with-stimulated-raman-scattering-srs)
+This experimำnt design is based on the paper name [Rapid, Sensitive and Selective Optical Glucose Sensing with Stimulated Raman Scattering (SRS)](https://github.com/fizzyf0xy/Raman/blob/main/review%20literature.md#1-rapid-sensitive-and-selective-optical-glucose-sensing-with-stimulated-raman-scattering-srs)
 
 **Glucose concentration preparation**
   Reference concentration: 75, 50, 25, 10, 5, 2.5 $mol/m^3$
