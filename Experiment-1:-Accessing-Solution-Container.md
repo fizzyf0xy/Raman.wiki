@@ -8,6 +8,8 @@
       - [Software](#software)
       - [Logs](#logs)
     - [Experiment/Measurement](#experimentmeasurement)
+      - [Measurement](#measurement)
+  - [Result](#result)
 
 ## Question 1: Is there any difference between a glass container and a plastic container?
 
@@ -46,7 +48,7 @@ To answer this question. I will
 - Spectro Center: 1000
 - Acq. time (s): 360
 - Accumulation: 1
-- Gratng: 600
+- Grating: 600
 
 #### Logs
 
@@ -57,9 +59,31 @@ To answer this question. I will
 
 ### Experiment/Measurement
 
+![20240222_200634](https://github.com/fizzyf0xy/Raman/assets/9990003/c5a86a04-7718-47a6-8fdb-c280bcaba692)
+
+We start the experiment by deciding that the laser placement must not change.
+Throughout the experiment, the placement of the super head is strictly set at $x = 10.0$, $y = 16.0$ and $z = 37.6$.
+Thus, when the container is filled with water such that the height of the water is equal, the focus of the laser will be around 1 cm under the water surface.
+Please note that the placement is relative to the origin point set at our lab.
+
 ![20240222_192834](https://github.com/fizzyf0xy/Raman/assets/9990003/3186fc18-3e2b-4c31-b453-63715b238420)
 ![20240222_192812](https://github.com/fizzyf0xy/Raman/assets/9990003/a59e0296-79a2-493b-b91c-cd2d71ff415f)
 ![20240222_200642](https://github.com/fizzyf0xy/Raman/assets/9990003/25ce4067-60c0-4a8f-997c-35311d2d2fa7)
-![20240222_200634](https://github.com/fizzyf0xy/Raman/assets/9990003/c5a86a04-7718-47a6-8fdb-c280bcaba692)
 
+The height of the water is decided using the 25 ml mark on the glass container.
+Then, we eyeballed the height of the plastic container to match the other one.
 
+After we set these parameters, both containers are clean and dry for the empty measurement.
+
+#### Measurement
+
+The steps of measurement are as follows
+
+1. Measuring System Noise
+2. Measuring External Noise
+3. Measuring Empty Glass
+4. Measuring Empty Plastic
+5. Measuring Glass with Water
+6. Measuring Plastic with Water
+
+## Result
