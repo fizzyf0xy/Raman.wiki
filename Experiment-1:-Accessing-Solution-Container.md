@@ -57,3 +57,9 @@ To answer this question. I will
 
 ### Experiment/Measurement
 
+![20240222_192834](https://github.com/fizzyf0xy/Raman/assets/9990003/3186fc18-3e2b-4c31-b453-63715b238420)
+![20240222_192812](https://github.com/fizzyf0xy/Raman/assets/9990003/a59e0296-79a2-493b-b91c-cd2d71ff415f)
+![20240222_200642](https://github.com/fizzyf0xy/Raman/assets/9990003/25ce4067-60c0-4a8f-997c-35311d2d2fa7)
+![20240222_200634](https://github.com/fizzyf0xy/Raman/assets/9990003/c5a86a04-7718-47a6-8fdb-c280bcaba692)
+
+
