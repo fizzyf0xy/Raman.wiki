@@ -37,10 +37,12 @@ Software:
 - Accumulation: 1
 - Gratng: 600
 
-Time: 17:37
-Date: 22-02-2024
-Temp: 25.3
-Humidity: 52%
+Logs
+
+- Time: 17:37
+- Date: 22-02-2024
+- Temp: 25.3
+- Humidity: 52%
 
 ## Question 1: Is there any differeces between glass holder and plastic holder?
 
